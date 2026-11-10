@@ -1,15 +1,11 @@
 interface Car{
-    public boolean park();
+    public void park();
+    public void accellerate();
 }
 class Practice{
     public static void main(String args[]){
-        Car c1=()->{
-            return true;
-        };
+        //Car c1=()->{}; //illegal (Car is nit a functional interface)
         
-        System.out.println(c1.park());
         
-        Car c2=()->true;
-        System.out.println(c1.park());
     }
 }
