@@ -15,11 +15,9 @@ public class MyJavaProggramme {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.println("hello Java");
+        FirstJavaClass c1=new FirstJavaClass("Omalmi");
+        System.out.println(c1.getName());
         
-        String _var="Hello";
-        
-        System.out.println(_var);
     }
     
 }
