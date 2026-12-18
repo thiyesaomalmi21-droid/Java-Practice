@@ -21,4 +21,7 @@ public class FirstJavaClass {
     FirstJavaClass(String name){
         setName(name);
     }
+    { 
+        System.out.println("hello Mello");
+    }
 }
