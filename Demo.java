@@ -1,6 +1,14 @@
+interface Vehicle{
+    public void park();
+}
 class Demo{
     public static void main(String args[]){
-        String sf=String.format("%4$d,%3$d",100,200,300,400);
-        System.out.println(sf);
+        Vehicle v1=new Vehicle(){
+            public void park(){
+                System.out.println("Anonymous inner");
+            }
+        };
+        
+        v1.park();
     }
 }
